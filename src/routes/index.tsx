@@ -300,13 +300,16 @@ function Index() {
       <section id="contact" className="px-6 py-24 text-center md:px-12">
         <p className="font-display text-2xl tracking-[0.3em] text-secondary">AVAILABLE FOR TECHNICAL SUPPORT ROLES</p>
         <a
-          href="mailto:mpho.makate@example.com"
+          href="mailto:mphthpl@gmail.com"
           className="mt-4 inline-block font-display text-[clamp(2rem,7vw,6rem)] uppercase leading-none hover:text-secondary"
         >
-          mpho.makate@example.com
+          mphthpl@gmail.com
         </a>
         <p className="mt-6 font-display text-xl tracking-wider text-muted-foreground">
-          Midrand, Gauteng · Phone number to be added
+          Midrand, Gauteng ·{" "}
+          <a href="tel:+27682445695" className="hover:text-secondary">
+            068 244 5695
+          </a>
         </p>
       </section>
 
