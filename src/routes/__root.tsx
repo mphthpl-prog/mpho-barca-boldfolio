@@ -81,16 +81,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Mpho — IT Technician Portfolio" },
+      { title: "Mpho Makate — Portfolio of Evidence" },
       {
         name: "description",
-        content: "IT technician with experience across support, networks, hardware and systems.",
+        content:
+          "Mpho Makate is a Technical Support learner in a MICT SETA learnership, based in Midrand, Gauteng, with IT Helpdesk, contact centre and administration experience.",
       },
-      { name: "author", content: "Mpho" },
-      { property: "og:title", content: "Mpho — IT Technician Portfolio" },
+      { name: "author", content: "Mpho Makate" },
+      { property: "og:title", content: "Mpho Makate — Portfolio of Evidence" },
       {
         property: "og:description",
-        content: "IT technician with experience across support, networks, hardware and systems.",
+        content:
+          "Technical Support learner with hands-on experience in helpdesk ticketing, hardware and software fault finding, cabling and customer service.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -3,17 +3,17 @@ import { createFileRoute } from "@tanstack/react-router";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Mpho — IT Technician Portfolio" },
+      { title: "Mpho Makate — Portfolio of Evidence | Technical Support Learner" },
       {
         name: "description",
         content:
-          "Mpho is an IT technician with hands-on experience across support, networks, hardware and systems.",
+          "Portfolio of evidence for Mpho Makate, a Technical Support learner in a MICT SETA learnership based in Midrand, Gauteng — helpdesk, hardware, software, cabling and customer service.",
       },
-      { property: "og:title", content: "Mpho — IT Technician Portfolio" },
+      { property: "og:title", content: "Mpho Makate — Portfolio of Evidence" },
       {
         property: "og:description",
         content:
-          "Hands-on IT support, networks, hardware and systems — one technician, many experiences.",
+          "Technical Support learner with IT Helpdesk, contact centre and administration experience at Digital Generation.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -22,200 +22,125 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const services = [
+const abilities = [
   {
     n: "01",
-    title: "Help Desk & Support",
-    kind: "Tier 1 – 3",
-    copy: "Diagnosing and fixing user issues fast, in person and remotely, with clear notes and no jargon.",
+    title: "Troubleshooting Hardware",
+    kind: "Fault finding",
+    copy: "Diagnosing a desktop that powers on but shows no display and beeps continuously: checking the power cable and monitor connection, opening the case safely, removing and reseating the RAM, cleaning dust from the RAM slots, testing one RAM stick at a time, and confirming the machine boots correctly after reseating.",
     tone: "bg-primary text-primary-foreground",
   },
   {
     n: "02",
-    title: "Networks & Cabling",
-    kind: "LAN / WAN / Wi-Fi",
-    copy: "Racking, patching, configuring routers and switches, and tracing the fault nobody else can find.",
+    title: "Troubleshooting Software",
+    kind: "Windows desktop",
+    copy: "Solving day-to-day Windows problems with the tools already on the machine — On-Screen Keyboard when a device fails, refreshing the desktop, Task Manager to end a stuck process, and Settings to correct the configuration that caused the fault.",
     tone: "bg-secondary text-secondary-foreground",
   },
   {
     n: "03",
-    title: "Hardware & Repairs",
-    kind: "Desktops / Laptops / Printers",
-    copy: "Builds, upgrades, component swaps and data recovery that keep old machines earning their keep.",
+    title: "Helpdesk & Ticket Logging",
+    kind: "Freshdesk / Zendesk / ServiceNow",
+    copy: "Logging a ticket correctly every time: collecting the user's details, writing an accurate problem description, choosing the right category and priority, assigning the ticket, resolving it and closing it with feedback to the user.",
     tone: "bg-accent text-accent-foreground",
   },
   {
     n: "04",
-    title: "Systems Administration",
-    kind: "Windows / Linux / Server",
-    copy: "Accounts, permissions, updates, backups and monitoring set up once and kept healthy.",
+    title: "Network Cabling",
+    kind: "Cat5e / Cat6",
+    copy: "Understanding network cabling end to end — Cat5e and Cat6 cable, RJ45 connectors, crimping and testing cables, patch panels, wall outlets and cable management. Installing and replacing the cables that connect computers, printers and routers, then testing for connectivity faults.",
     tone: "bg-foreground text-background",
   },
   {
     n: "05",
-    title: "Security & Backup",
-    kind: "Endpoint / Data",
-    copy: "Antivirus, patching, access control and tested restores so a bad day never becomes a lost week.",
+    title: "Basic Coding",
+    kind: "HTML / CSS",
+    copy: "Working knowledge of how programs take input and produce output, HTML for page structure and forms, and CSS for styling — enough to read a page, fix a layout and understand what a developer is describing.",
     tone: "bg-primary text-primary-foreground",
   },
   {
     n: "06",
-    title: "CCTV & Access Control",
-    kind: "Install / Service",
-    copy: "Cameras, DVR/NVR, biometric readers and door control installed, configured and maintained.",
+    title: "Customer Service & Administration",
+    kind: "Users & records",
+    copy: "Communicating professionally with users: listening, asking the right questions, explaining the solution in plain language, and keeping accurate records so the next person can pick the job up without asking.",
     tone: "bg-secondary text-secondary-foreground",
   },
 ];
 
-const experience = [
+const duties = [
+  "Answered incoming calls and logged IT tickets for users with technical problems.",
+  "Provided first-line technical support for hardware, software and network issues.",
+  "Followed up on tickets and escalated unresolved issues to senior technicians.",
+  "Worked as a Contact Centre Agent, handling customer queries professionally and meeting service targets.",
+  "Worked as an Administrator, capturing data, filing documents, updating records and preparing reports.",
+];
+
+const practical = [
   {
-    years: "2024 — Now",
-    role: "IT Technician",
-    place: "Current employer",
-    copy: "Own the day-to-day support for staff and systems: incidents, installations, network upkeep and vendor liaison.",
+    where: "At Digital Generation",
+    items: [
+      "Handled live calls and turned them into properly categorised tickets, then chased them to closure.",
+      "Walked users through software fixes on the phone, and escalated what first line could not clear.",
+      "Kept records and reports accurate because the admin side of the role depended on them.",
+    ],
   },
   {
-    years: "2022 — 2024",
-    role: "Junior IT Support",
-    place: "Previous employer",
-    copy: "Desk-side support, imaging and deploying workstations, printer and peripheral fixes, inventory control.",
-  },
-  {
-    years: "2021 — 2022",
-    role: "IT Intern / Assistant",
-    place: "First role",
-    copy: "Cabling, hardware assembly, OS installs and learning how a real network behaves under pressure.",
+    where: "In class practicals",
+    items: [
+      "Rebuilt and reseated components on desktop machines to reproduce and clear boot faults.",
+      "Crimped and tested Cat5e and Cat6 leads, and terminated them at patch panels and wall outlets.",
+      "Practised ticket logging end to end, from user details through to closing feedback.",
+    ],
   },
 ];
 
-const skillGroups = [
-  {
-    group: "Systems",
-    items: ["Windows 10/11", "Windows Server", "Linux (Ubuntu)", "Microsoft 365", "Active Directory"],
-  },
-  {
-    group: "Network",
-    items: ["TCP/IP & DNS", "Routers / Switches", "Wi-Fi design", "VPN setup", "Cabling & crimping"],
-  },
-  {
-    group: "Hands-on",
-    items: ["Hardware repair", "Data recovery", "Imaging & deployment", "CCTV / NVR", "Biometric access"],
-  },
-  {
-    group: "Working style",
-    items: ["Clear communication", "Documentation", "Calm under pressure", "Fast diagnosis", "Training users"],
-  },
+const evidence = [
+  { label: "Certificate — Business Administration NQF Level 3", tag: "Certificate" },
+  { label: "Learnership proof — MICT SETA Technical Support", tag: "Certificate" },
+  { label: "Screenshot — ticket logged and closed in Freshdesk", tag: "Screenshot" },
+  { label: "Screenshot — ticket queue in Zendesk or ServiceNow", tag: "Screenshot" },
+  { label: "Photo — RAM reseated to clear a no-display beep code", tag: "Photo" },
+  { label: "Photo — Cat6 lead crimped and tested", tag: "Photo" },
+  { label: "Photo — patch panel and wall outlet termination", tag: "Photo" },
+  { label: "Photo — workstation or server rack you worked on", tag: "Photo" },
 ];
 
-const certs = ["CompTIA A+", "CompTIA Network+", "Microsoft 365 Fundamentals", "CCNA (studying)"];
+const chips = ["Helpdesk", "Hardware", "Software", "Cabling", "Ticketing", "Customer Service"];
 
 function Index() {
   return (
     <div className="min-h-screen bg-background text-foreground font-body">
-      <header className="flex items-center justify-between px-6 py-5 md:px-12">
-        <span className="font-display text-3xl tracking-wide">MPHO</span>
-        <nav className="flex gap-6 font-display text-xl tracking-wider">
-          <a href="#services" className="hover:text-secondary">
-            Services
-          </a>
-          <a href="#experience" className="hover:text-secondary">
-            Experience
-          </a>
-          <a href="#skills" className="hover:text-secondary">
-            Skills
-          </a>
-          <a href="#contact" className="hover:text-secondary">
-            Contact
-          </a>
+      <header className="flex flex-wrap items-center justify-between gap-4 px-6 py-5 md:px-12">
+        <span className="font-display text-3xl tracking-wide">MPHO MAKATE</span>
+        <nav className="flex flex-wrap gap-5 font-display text-lg tracking-wider md:gap-6">
+          <a href="#about" className="hover:text-secondary">About</a>
+          <a href="#education" className="hover:text-secondary">Education</a>
+          <a href="#experience" className="hover:text-secondary">Experience</a>
+          <a href="#abilities" className="hover:text-secondary">Abilities</a>
+          <a href="#evidence" className="hover:text-secondary">Evidence</a>
+          <a href="#contact" className="hover:text-secondary">Contact</a>
         </nav>
       </header>
 
       <section className="relative overflow-hidden px-6 pb-16 pt-10 md:px-12">
         <div className="stripes absolute inset-y-0 right-0 hidden w-1/3 md:block" aria-hidden />
         <p className="relative font-display text-2xl tracking-[0.3em] text-secondary">
-          IT TECHNICIAN · PORTFOLIO
+          PORTFOLIO OF EVIDENCE · MIDRAND, GAUTENG
         </p>
-        <h1 className="relative mt-4 max-w-5xl font-display text-[clamp(3.5rem,12vw,10rem)] leading-[0.85] uppercase">
-          Més que <span className="text-secondary">un</span> tècnic.
+        <h1 className="relative mt-4 font-display text-[clamp(3.5rem,12vw,10rem)] leading-[0.85] uppercase">
+          Mpho <span className="text-secondary">Makate</span>
         </h1>
-        <p className="relative mt-8 max-w-xl text-lg text-muted-foreground">
-          I'm Mpho — an IT technician with experience across support, networks, hardware and systems.
-          Whatever is broken, slow or unsecured, I find it, fix it and write down how so it stays fixed.
+        <p className="relative mt-6 font-display text-3xl uppercase tracking-wider text-accent">
+          Technical Support Learner — MICT SETA Learnership Programme
+        </p>
+        <p className="relative mt-8 max-w-2xl text-lg text-muted-foreground">
+          I am a motivated and reliable Technical Support learner with a strong background in Business
+          Administration and Customer Service, combined with practical IT Helpdesk experience. I am
+          passionate about IT and about helping users solve computer problems professionally.
         </p>
         <div className="relative mt-8 flex flex-wrap gap-3 font-display text-xl tracking-wider">
-          {["Support", "Networks", "Hardware", "Systems", "Security"].map((s) => (
-            <span key={s} className="rounded-sm border border-border px-4 py-1">
-              {s}
-            </span>
-          ))}
-        </div>
-      </section>
-
-      <section id="services" className="px-6 py-16 md:px-12">
-        <h2 className="font-display text-6xl uppercase">What I do</h2>
-        <p className="mt-3 max-w-xl text-muted-foreground">
-          A wide toolkit from years of different roles — the kind of work that keeps an office running.
-        </p>
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
-          {services.map((s) => (
-            <article
-              key={s.n}
-              className={`${s.tone} group flex min-h-72 flex-col justify-between rounded-sm p-8 transition-transform hover:-translate-y-1`}
-            >
-              <div className="flex justify-between font-display text-2xl">
-                <span>{s.n}</span>
-                <span className="text-sm uppercase tracking-widest opacity-80">{s.kind}</span>
-              </div>
-              <div>
-                <h3 className="font-display text-5xl uppercase leading-none">{s.title}</h3>
-                <p className="mt-3 max-w-sm text-sm opacity-90">{s.copy}</p>
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section id="experience" className="bg-primary px-6 py-20 text-primary-foreground md:px-12">
-        <h2 className="font-display text-6xl uppercase">Experience</h2>
-        <ol className="mt-10 space-y-10 border-l-2 border-primary-foreground/30 pl-8">
-          {experience.map((e) => (
-            <li key={e.years} className="relative">
-              <span
-                className="absolute -left-[2.6rem] top-2 h-4 w-4 rounded-full bg-accent"
-                aria-hidden
-              />
-              <p className="font-display text-2xl tracking-wider text-accent">{e.years}</p>
-              <h3 className="mt-1 font-display text-4xl uppercase leading-none">{e.role}</h3>
-              <p className="text-sm uppercase tracking-widest opacity-75">{e.place}</p>
-              <p className="mt-2 max-w-xl">{e.copy}</p>
-            </li>
-          ))}
-        </ol>
-      </section>
-
-      <section id="skills" className="px-6 py-20 md:px-12">
-        <h2 className="font-display text-6xl uppercase">Skills</h2>
-        <div className="mt-10 grid gap-10 md:grid-cols-2">
-          {skillGroups.map((g) => (
-            <div key={g.group}>
-              <p className="font-display text-2xl tracking-wider text-secondary">{g.group}</p>
-              <ul className="mt-4 flex flex-wrap gap-2">
-                {g.items.map((i) => (
-                  <li
-                    key={i}
-                    className="rounded-sm border border-border bg-card px-3 py-1 text-sm text-card-foreground"
-                  >
-                    {i}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-        <div className="mt-14 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-border pt-8">
-          <p className="font-display text-2xl tracking-wider">Certifications</p>
-          {certs.map((c) => (
-            <span key={c} className="font-display text-xl tracking-wider text-muted-foreground">
+          {chips.map((c) => (
+            <span key={c} className="rounded-sm border border-border px-4 py-1">
               {c}
             </span>
           ))}
@@ -229,25 +154,160 @@ function Index() {
         </h2>
         <div className="space-y-4 text-lg">
           <p>
-            I've worked in several IT environments, so I've learned to adapt quickly: new users, new
-            gear, new networks. I like the practical side — getting hands on the machine, tracing the
-            cable, reading the log.
+            I work best where people and machines meet. A user calls with a problem, and my job is to
+            understand it, fix it or hand it over cleanly, and make sure the record shows exactly what
+            happened.
           </p>
           <p>
-            I care about the unglamorous parts too: backups that actually restore, labels on every
-            port, and notes the next person can follow.
+            My training in Business Administration gave me the professional side of the job —
+            communication, customer service and workplace ethics. My time on a live helpdesk gave me
+            the technical side. Together they mean I can hold a conversation with a frustrated user
+            and still diagnose the fault underneath.
           </p>
         </div>
       </section>
 
+      <section id="education" className="px-6 py-20 md:px-12">
+        <h2 className="font-display text-6xl uppercase">Education</h2>
+        <div className="mt-10 grid gap-6 md:grid-cols-2">
+          <article className="rounded-sm border border-border bg-card p-8">
+            <p className="font-display text-2xl tracking-wider text-secondary">Completed</p>
+            <h3 className="mt-2 font-display text-5xl uppercase leading-none">
+              Business Administration
+            </h3>
+            <p className="mt-2 font-display text-xl tracking-wider text-muted-foreground">
+              NQF Level 3 · KVR Training
+            </p>
+            <p className="mt-4 max-w-md text-muted-foreground">
+              This qualification taught me office administration, professional communication,
+              customer service and workplace ethics — the habits I now use on every helpdesk call.
+            </p>
+          </article>
+          <article className="rounded-sm bg-primary p-8 text-primary-foreground">
+            <p className="font-display text-2xl tracking-wider text-accent">In progress</p>
+            <h3 className="mt-2 font-display text-5xl uppercase leading-none">
+              Technical Support Learnership
+            </h3>
+            <p className="mt-2 font-display text-xl tracking-wider opacity-80">
+              Funded by MICT SETA
+            </p>
+            <p className="mt-4 max-w-md opacity-90">
+              Practical, workplace-based training in technical support: fault finding, ticketing,
+              hardware and network fundamentals, and the professional conduct expected in an IT
+              environment.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" className="bg-primary px-6 py-20 text-primary-foreground md:px-12">
+        <h2 className="font-display text-6xl uppercase">Work Experience</h2>
+        <div className="mt-10 border-l-2 border-primary-foreground/30 pl-8">
+          <p className="font-display text-2xl tracking-wider text-accent">1 Year 6 Months</p>
+          <h3 className="mt-1 font-display text-5xl uppercase leading-none">Digital Generation</h3>
+          <p className="mt-2 text-sm uppercase tracking-widest opacity-75">
+            IT Helpdesk Agent · Contact Centre Agent · Administrator
+          </p>
+          <ul className="mt-6 space-y-3">
+            {duties.map((d) => (
+              <li key={d} className="flex max-w-2xl gap-3">
+                <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-accent" aria-hidden />
+                <span>{d}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section id="abilities" className="px-6 py-20 md:px-12">
+        <h2 className="font-display text-6xl uppercase">Technical Abilities</h2>
+        <p className="mt-3 max-w-xl text-muted-foreground">
+          Six abilities I can demonstrate, each one learned on a real job or in a class practical.
+        </p>
+        <div className="mt-10 grid gap-6 md:grid-cols-2">
+          {abilities.map((a) => (
+            <article
+              key={a.n}
+              className={`${a.tone} flex min-h-72 flex-col justify-between rounded-sm p-8 transition-transform hover:-translate-y-1`}
+            >
+              <div className="flex justify-between font-display text-2xl">
+                <span>{a.n}</span>
+                <span className="text-sm uppercase tracking-widest opacity-80">{a.kind}</span>
+              </div>
+              <div>
+                <h3 className="font-display text-5xl uppercase leading-none">{a.title}</h3>
+                <p className="mt-3 max-w-sm text-sm opacity-90">{a.copy}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="practical" className="px-6 pb-20 md:px-12">
+        <h2 className="font-display text-6xl uppercase">Practical Experience</h2>
+        <div className="mt-10 grid gap-10 md:grid-cols-2">
+          {practical.map((p) => (
+            <div key={p.where}>
+              <p className="font-display text-2xl tracking-wider text-secondary">{p.where}</p>
+              <ul className="mt-4 space-y-3">
+                {p.items.map((i) => (
+                  <li key={i} className="flex gap-3 text-muted-foreground">
+                    <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-secondary" aria-hidden />
+                    <span>{i}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="goal" className="bg-accent px-6 py-20 text-accent-foreground md:px-12">
+        <h2 className="font-display text-6xl uppercase">Career Goal</h2>
+        <p className="mt-6 max-w-3xl font-display text-[clamp(1.75rem,4vw,3.5rem)] uppercase leading-[1.05]">
+          My goal is to become a qualified Technical Support Technician / IT Support Technician and
+          grow in the IT industry, using my experience in Business Administration, Contact Centre and
+          IT Helpdesk.
+        </p>
+      </section>
+
+      <section id="evidence" className="px-6 py-20 md:px-12">
+        <h2 className="font-display text-6xl uppercase">Portfolio of Evidence</h2>
+        <p className="mt-3 max-w-xl text-muted-foreground">
+          Space reserved for the proof behind each ability — certificates, screenshots and photos.
+          Drop each item into its slot as it becomes available.
+        </p>
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {evidence.map((e, i) => (
+            <figure
+              key={e.label}
+              className="flex aspect-[4/3] flex-col justify-between rounded-sm border-2 border-dashed border-border bg-card p-5"
+            >
+              <div className="flex items-center justify-between">
+                <span className="font-display text-3xl text-muted-foreground/50">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <span className="rounded-sm border border-border px-2 py-0.5 font-display text-sm uppercase tracking-widest text-muted-foreground">
+                  {e.tag}
+                </span>
+              </div>
+              <figcaption className="text-sm text-muted-foreground">{e.label}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
       <section id="contact" className="px-6 py-24 text-center md:px-12">
-        <p className="font-display text-2xl tracking-[0.3em] text-secondary">NEED AN IT TECHNICIAN?</p>
+        <p className="font-display text-2xl tracking-[0.3em] text-secondary">AVAILABLE FOR TECHNICAL SUPPORT ROLES</p>
         <a
-          href="mailto:hello@example.com"
-          className="mt-4 inline-block font-display text-[clamp(2.5rem,8vw,7rem)] uppercase leading-none hover:text-secondary"
+          href="mailto:mpho.makate@example.com"
+          className="mt-4 inline-block font-display text-[clamp(2rem,7vw,6rem)] uppercase leading-none hover:text-secondary"
         >
-          hello@example.com
+          mpho.makate@example.com
         </a>
+        <p className="mt-6 font-display text-xl tracking-wider text-muted-foreground">
+          Midrand, Gauteng · Phone number to be added
+        </p>
       </section>
 
       <footer className="stripes-h h-3" aria-hidden />

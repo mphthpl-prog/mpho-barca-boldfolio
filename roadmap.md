@@ -1,0 +1,6 @@
+# Roadmap
+
+- [x] Rebuild portfolio from the uploaded brief (Mpho Makate, Portfolio of Evidence)
+- [x] Add real education, work experience, technical abilities, practical experience, career goal
+- [x] Add evidence/photo/certificate placeholder slots
+- [ ] Replace placeholder email and phone with Mpho's real contact details
