@@ -123,7 +123,28 @@ function Index() {
       </header>
 
       <section className="relative overflow-hidden px-6 pb-16 pt-10 md:px-12">
-        <div className="stripes absolute inset-y-0 right-0 hidden w-1/3 md:block" aria-hidden />
+        <div className="stripes absolute inset-y-0 right-0 hidden w-1/3 md:flex md:items-center md:justify-center" aria-hidden>
+          <svg viewBox="0 0 200 240" className="w-40 drop-shadow-2xl lg:w-56" data-testid="hero-badge">
+            <defs>
+              <clipPath id="crest"><path d="M100 6 C150 6 186 14 194 20 C196 120 160 196 100 234 C40 196 4 120 6 20 C14 14 50 6 100 6 Z" /></clipPath>
+            </defs>
+            <g clipPath="url(#crest)">
+              <rect width="200" height="240" fill="var(--primary)" />
+              {[0, 1, 2, 3, 4].map((i) => (
+                <rect key={i} x={20 + i * 36} y="96" width="18" height="150" fill="var(--secondary)" />
+              ))}
+              <rect x="0" y="0" width="100" height="96" fill="#f4f1ea" />
+              <path d="M44 0 h12 v96 h-12z M0 42 h100 v12 h-100z" fill="#c8102e" />
+              <rect x="100" y="0" width="100" height="96" fill="var(--accent)" />
+              {[0, 1, 2, 3].map((i) => (
+                <rect key={i} x={110 + i * 22} y="0" width="10" height="96" fill="#c8102e" />
+              ))}
+              <rect x="0" y="86" width="200" height="22" fill="#f4f1ea" />
+              <text x="100" y="103" textAnchor="middle" fontFamily="var(--font-display)" fontSize="20" letterSpacing="4" fill="var(--primary)">M · M</text>
+            </g>
+            <path d="M100 6 C150 6 186 14 194 20 C196 120 160 196 100 234 C40 196 4 120 6 20 C14 14 50 6 100 6 Z" fill="none" stroke="var(--accent)" strokeWidth="8" />
+          </svg>
+        </div>
         <p className="relative font-display text-2xl tracking-[0.3em] text-secondary">
           PORTFOLIO OF EVIDENCE · MIDRAND, GAUTENG
         </p>
