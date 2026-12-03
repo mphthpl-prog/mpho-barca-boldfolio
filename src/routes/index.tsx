@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import ticketAsset from "@/assets/evidence_ticket.jpg.asset.json";
+import ba3Asset from "@/assets/evidence_ba3_certificate.jpg.asset.json";
 import cosAsset from "@/assets/evidence_certificate_of_service.jpg.asset.json";
 import cosPdf from "@/assets/evidence_certificate_of_service.pdf.asset.json";
 import matricAsset from "@/assets/evidence_matric_certificate.jpg.asset.json";
@@ -109,10 +109,11 @@ type EvidenceItem = {
 
 const evidence: EvidenceItem[] = [
   {
-    tag: "Screenshot",
-    label: "Ticket logged and confirmed — PayFast Merchant Services, Ticket ID #1901234",
-    img: ticketAsset.url,
-    alt: "Ticket confirmation email showing Ticket ID 1901234 assigned by the Merchant Services team",
+    tag: "Certificate",
+    label:
+      "National Certificate: Business Administration Services Level 03 — Services SETA, SAQA ID 23655, 126 credits, issued 28 September 2026",
+    img: ba3Asset.url,
+    alt: "Services SETA Certificate of Competence for Thapelo Makate: National Certificate Business Administration Services Level 03, SAQA ID 23655, 126 credits, issued 28 September 2026",
     doc: null,
   },
   {
