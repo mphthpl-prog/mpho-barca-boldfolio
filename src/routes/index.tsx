@@ -155,9 +155,10 @@ function Index() {
           Technical Support Learner — MICT SETA Learnership Programme
         </p>
         <p className="relative mt-8 max-w-2xl text-lg text-muted-foreground">
-          I am a motivated and reliable Technical Support learner with a strong background in Business
-          Administration and Customer Service, combined with practical IT Helpdesk experience. I am
-          passionate about IT and about helping users solve computer problems professionally.
+          I am a motivated and reliable Technical Support learner, currently an IT Support Intern at
+          Mavis Strategic Partners, with a strong background in Business Administration and Customer
+          Service combined with practical IT Helpdesk experience. I am passionate about IT and about
+          helping users solve computer problems professionally.
         </p>
         <div className="relative mt-8 flex flex-wrap gap-3 font-display text-xl tracking-wider">
           {chips.map((c) => (
@@ -224,6 +225,18 @@ function Index() {
       <section id="experience" className="bg-primary px-6 py-20 text-primary-foreground md:px-12">
         <h2 className="font-display text-6xl uppercase">Work Experience</h2>
         <div className="mt-10 border-l-2 border-primary-foreground/30 pl-8">
+          <p className="font-display text-2xl tracking-wider text-accent">
+            Current · IT Support Intern
+          </p>
+          <h3 className="mt-1 font-display text-5xl uppercase leading-none">
+            Mavis Strategic Partners
+          </h3>
+          <p className="mt-4 max-w-2xl opacity-90">
+            I am currently an IT Support Intern at Mavis Strategic Partners, working in a live
+            workplace IT environment and applying the technical support skills I am training in.
+          </p>
+        </div>
+        <div className="mt-12 border-l-2 border-primary-foreground/30 pl-8">
           <p className="font-display text-2xl tracking-wider text-accent">1 Year 6 Months</p>
           <h3 className="mt-1 font-display text-5xl uppercase leading-none">Digital Generation</h3>
           <p className="mt-2 text-sm uppercase tracking-widest opacity-75">
