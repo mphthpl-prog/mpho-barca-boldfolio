@@ -1,4 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
+import ticketAsset from "@/assets/evidence_ticket.jpg.asset.json";
+import cosAsset from "@/assets/evidence_certificate_of_service.jpg.asset.json";
+import cosPdf from "@/assets/evidence_certificate_of_service.pdf.asset.json";
+import matricAsset from "@/assets/evidence_matric_certificate.jpg.asset.json";
+import matricPdf from "@/assets/evidence_matric_certificate.pdf.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -94,15 +99,37 @@ const practical = [
   },
 ];
 
-const evidence = [
-  { label: "Certificate — Business Administration NQF Level 3", tag: "Certificate" },
-  { label: "Learnership proof — MICT SETA Technical Support", tag: "Certificate" },
-  { label: "Screenshot — ticket logged and closed in Freshdesk", tag: "Screenshot" },
-  { label: "Screenshot — ticket queue in Zendesk or ServiceNow", tag: "Screenshot" },
-  { label: "Photo — RAM reseated to clear a no-display beep code", tag: "Photo" },
-  { label: "Photo — Cat6 lead crimped and tested", tag: "Photo" },
-  { label: "Photo — patch panel and wall outlet termination", tag: "Photo" },
-  { label: "Photo — workstation or server rack you worked on", tag: "Photo" },
+type EvidenceItem = {
+  tag: string;
+  label: string;
+  img: string;
+  alt: string;
+  doc: string | null;
+};
+
+const evidence: EvidenceItem[] = [
+  {
+    tag: "Screenshot",
+    label: "Ticket logged and confirmed — PayFast Merchant Services, Ticket ID #1901234",
+    img: ticketAsset.url,
+    alt: "Ticket confirmation email showing Ticket ID 1901234 assigned by the Merchant Services team",
+    doc: null,
+  },
+  {
+    tag: "Certificate",
+    label:
+      "Certificate of Service — Alviva Shared Management Services, deployed at DG as Contact Centre Agent, 01/07/2024 to 25/03/2025",
+    img: cosAsset.url,
+    alt: "Certificate of Service for Thapelo Makate, employed by Alviva Shared Management Services and deployed at DG as Contact Centre Agent from 01/07/2024 to 25/03/2025",
+    doc: cosPdf.url,
+  },
+  {
+    tag: "Certificate",
+    label: "National Senior Certificate — Thapelo Mpho Makate",
+    img: matricAsset.url,
+    alt: "National Senior Certificate awarded to Thapelo Mpho Makate, listing subjects, percentages and achievement levels",
+    doc: matricPdf.url,
+  },
 ];
 
 const chips = ["Helpdesk", "Hardware", "Software", "Cabling", "Ticketing", "Customer Service"];
@@ -308,24 +335,43 @@ function Index() {
       <section id="evidence" className="px-6 py-20 md:px-12">
         <h2 className="font-display text-6xl uppercase">Portfolio of Evidence</h2>
         <p className="mt-3 max-w-xl text-muted-foreground">
-          Space reserved for the proof behind each ability — certificates, screenshots and photos.
-          Drop each item into its slot as it becomes available.
+          The documents behind what is claimed on this page. Select any tile to open the full
+          document.
         </p>
-        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {evidence.map((e, i) => (
             <figure
               key={e.label}
-              className="flex aspect-[4/3] flex-col justify-between rounded-sm border-2 border-dashed border-border bg-card p-5"
+              className="flex flex-col overflow-hidden rounded-sm border border-border bg-card"
             >
-              <div className="flex items-center justify-between">
-                <span className="font-display text-3xl text-muted-foreground/50">
+              <div className="flex items-center justify-between px-5 py-3">
+                <span className="font-display text-2xl text-muted-foreground/60">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <span className="rounded-sm border border-border px-2 py-0.5 font-display text-sm uppercase tracking-widest text-muted-foreground">
                   {e.tag}
                 </span>
               </div>
-              <figcaption className="text-sm text-muted-foreground">{e.label}</figcaption>
+              <a
+                href={e.doc ?? e.img}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`Open ${e.label}`}
+                className="block aspect-[3/4] bg-muted/40"
+              >
+                <img
+                  src={e.img}
+                  alt={e.alt}
+                  loading="lazy"
+                  className="h-full w-full object-contain"
+                />
+              </a>
+              <figcaption className="flex items-start justify-between gap-3 p-5">
+                <span className="text-sm text-muted-foreground">{e.label}</span>
+                <span className="shrink-0 font-display text-sm uppercase tracking-widest text-secondary">
+                  {e.doc ? "Open PDF" : "Open"}
+                </span>
+              </figcaption>
             </figure>
           ))}
         </div>
