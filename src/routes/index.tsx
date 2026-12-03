@@ -265,9 +265,25 @@ function Index() {
           </p>
         </div>
         <div className="mt-12 border-l-2 border-primary-foreground/30 pl-8">
-          <p className="font-display text-2xl tracking-wider text-accent">1 Year 6 Months</p>
+          <p className="font-display text-2xl tracking-wider text-accent">
+            1 Year 6 Months · September 2023 – March 2025
+          </p>
           <h3 className="mt-1 font-display text-5xl uppercase leading-none">Digital Generation</h3>
-          <p className="mt-2 text-sm uppercase tracking-widest opacity-75">
+          <div className="mt-4 flex flex-col gap-4 sm:flex-row sm:gap-10">
+            <div>
+              <p className="font-display text-xl tracking-wider text-accent">Intern</p>
+              <p className="text-sm uppercase tracking-widest opacity-75">
+                September 2023 – June 2024
+              </p>
+            </div>
+            <div>
+              <p className="font-display text-xl tracking-wider text-accent">Employee</p>
+              <p className="text-sm uppercase tracking-widest opacity-75">
+                July 2024 – March 2025
+              </p>
+            </div>
+          </div>
+          <p className="mt-4 text-sm uppercase tracking-widest opacity-75">
             IT Helpdesk Agent · Contact Centre Agent · Administrator
           </p>
           <ul className="mt-6 space-y-3">
